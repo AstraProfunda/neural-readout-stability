@@ -4,6 +4,8 @@
 
 *Nuoyan Xu (AstraProfunda) · Independent computational neuroscience research portfolio · Version 0.1.0*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25716836.svg)](https://doi.org/10.5281/zenodo.25716836)
+
 This research programme asks whether information remains available when biological activity or computational model representations change, and what adaptation is required to recover it. It combines longitudinal mouse V1 reanalyses, model comparisons of human EEG–fMRI prediction, participant-disjoint perceptual similarity analyses, and preparatory audits of comparative neurobiology data. The analyses use published datasets; this is independent secondary research, not work conducted by the original laboratories or an assertion of collaboration.
 
 ![Framework](framework.png)
@@ -60,7 +62,7 @@ An associated ecological ML benchmark demonstrates complementary spatial holdout
 
 ## Citation, licensing and authorship
 
-Xu, N. (2026). *Neural Readout & Representational Stability: independent computational neuroscience research portfolio* (Version 0.1.0) [Computer software].
+Xu, N. (2026). *Neural Readout & Representational Stability: independent computational neuroscience research portfolio* (Version 0.1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25716836](https://doi.org/10.5281/zenodo.25716836).
 
 Original code: [MIT](LICENSE). Original documentation, figures and aggregate results: [CC BY 4.0](LICENSE-DOCS.md). Third-party materials retain their respective terms.
 

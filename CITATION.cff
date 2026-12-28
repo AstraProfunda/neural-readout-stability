@@ -4,6 +4,7 @@ title: "Neural Readout & Representational Stability"
 authors:
   - family-names: Xu
     given-names: Nuoyan
+doi: 10.5281/zenodo.25716836
 version: 0.1.0
 date-released: 2026-12-28
 repository-code: "https://github.com/AstraProfunda/neural-readout-stability"
