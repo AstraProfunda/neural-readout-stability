@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this independent reanalysis framework, please cite it and the original data providers."
+title: "Neural Readout & Representational Stability"
+authors:
+  - family-names: Xu
+    given-names: Nuoyan
+version: 0.1.0
+date-released: 2026-12-28
+repository-code: "https://github.com/AstraProfunda/neural-readout-stability"
+type: software
+abstract: "Research portfolio linking matched-budget decoder transfer, model-prediction comparison, and representation stability checks across published neuroscience and behavioural datasets. Exploratory secondary analyses, not a pooled meta-analysis."
+keywords:
+  - computational neuroscience
+  - representational drift
+  - neural decoding
+  - reproducibility
+  - representation learning

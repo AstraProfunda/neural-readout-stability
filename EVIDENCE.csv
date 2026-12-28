@@ -1,0 +1,11 @@
+tier,source,estimand,independent_units,observed_result,reproduction_status,reference,limit
+A1,Bauer 2024,matched orientation readout,7 mice,fixed 47.73%; target 59.33%; gap +11.60 pp,archived outputs/partial source,https://doi.org/10.1038/s41467-024-53326-x,pseudopopulation; normal experience only
+A2,Deitch 2021 development,30-way position,8 mice / 10 fields,25.58% to 42.04%; +16.46 pp,runnable after source download,https://doi.org/10.1016/j.cub.2021.07.062,same source as A3; protocol changes
+A2b,Deitch 2021 development,same predictions relaxed scoring,same 8 mice,chance-adjusted gaps 17.03/16.72/16.70 pp,runnable after source download,https://doi.org/10.1016/j.cub.2021.07.062,not new donors or independent effects
+A3,Deitch 2021 validation,near/far fixed-cardinality,6 new mice,near +6.06 pp; far +10.44 pp; 30-way +13.56 pp,runnable after source download,https://doi.org/10.1016/j.cub.2021.07.062,event sensitivity weaker; differing task difficulty; not different lab
+B1,Herzog 2026,EEG–BOLD sequence vs MLP,75 recordings,LSTM vs linear +0.180–0.271% relative MSE; MLP comparison seed-dependent,archived metrics/code,https://doi.org/10.1162/IMAG.a.1160,not participant-disjoint; no geometry
+B2,Hofmann FaceSim3D,perceptual global/local consistency,2077 non-overlap participants,rho .9368; 8/20 same sign; delta rho -.0243,rerun on private cleaned cache,https://doi.org/10.1098/rsos.251515,not neural; same face set
+C1,Pungor 2023,optic-lobe trend sensitivity,1 run / 649 ROIs,"PC1 69.5% raw, 56.8% linear, 31.9% Gaussian residual",archived descriptive analysis,https://doi.org/10.1016/j.cub.2023.05.069,stimulus alignment not established; not individual animals
+C2,Danionella navigation,trajectory quality,9 groups,9720 tracks; 95.8% median coverage,archived audit,https://doi.org/10.17617/3.OL0FHH,calibration unresolved
+P1,Marks & Goard 2021,longitudinal movie readout,not analysed,not analysed,planned,https://doi.org/10.1038/s41467-021-25436-3,archive 14.5GB
+P2,Spacek 2022,perturbation readout,not analysed,not analysed,planned,https://doi.org/10.7554/eLife.70469,data access 403; separate task and region
